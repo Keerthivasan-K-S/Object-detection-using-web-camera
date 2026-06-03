@@ -203,40 +203,16 @@ cv2.destroyAllWindows()
 ### i) Webcam Initialization
 
 The webcam is successfully initialized and starts capturing live video frames.
+<img width="1441" height="1092" alt="image" src="https://github.com/user-attachments/assets/8c3d3c4e-10f7-493e-aee4-f51ea6696d4b" />
 
-**Insert Screenshot Here**
-
----
-
-### ii) Object Detection on Live Video Stream
-
-Objects present in the webcam feed are detected by the YOLOv4 model.
-
-**Insert Screenshot Here**
 
 ---
 
-### iii) Bounding Boxes with Class Labels
-
-Detected objects are highlighted with bounding boxes and corresponding class labels.
-
-**Insert Screenshot Here**
-
----
-
-### iv) Detection with Confidence Scores
-
-The confidence score of each detected object is displayed along with the label.
-
-**Insert Screenshot Here**
-
----
-
-### v) Real-Time Object Detection Output
+### ii) Real-Time Object Detection Output
 
 The final output displays multiple detected objects in real time with labels and confidence values.
 
-**Insert Screenshot Here**
+<img width="1445" height="1088" alt="image" src="https://github.com/user-attachments/assets/779ffea3-3ad6-4b3e-a972-25090d9a9d68" />
 
 ---
 
